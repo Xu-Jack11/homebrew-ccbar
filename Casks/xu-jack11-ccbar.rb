@@ -1,6 +1,6 @@
 cask "xu-jack11-ccbar" do
-  version "1.1.65"
-  sha256 "b2a3e9297f1730dbf488a6bea92f2bf555551b02cb031792049c4151dc1f0bbd"
+  version "1.1.66"
+  sha256 "f2ebd671b6b26052ff59e0d77791be1b21aa8a8cbacc8be573d755e676151d4f"
 
   url "https://github.com/nanvon/cc-bar/releases/download/v#{version}/CCBar.app.zip"
   name "CCBar"
